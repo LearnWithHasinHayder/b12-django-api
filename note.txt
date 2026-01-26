@@ -36,3 +36,28 @@ api/v2/articles/
 
 CORS
 Cross Origin Resource Sharing
+
+
+//cors
+uv add django-cors-headers
+
+//settings.py
+INSTALLED_APPS = [
+    ...
+    'corsheaders',
+    ...
+]
+
+MIDDLEWARE = [
+    ...
+    'corsheaders.middleware.CorsMiddleware',
+    ...
+]
+
+CORS_ALLOWED_ORIGINS = [
+    "http://localhost:3000",
+    "http://abcd.com"
+]
+
+//dev cors
+CORS_ALLOW_ALL_ORIGINS = True
