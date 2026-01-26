@@ -1,0 +1,38 @@
+/articles GET
+/articles POST - new article 
+/articles DELETE - delete all articles
+
+/article/<id> GET - specific article
+/article/<id> PUT - update specific article
+/article/<id> PATCH - update specific article 
+/article/<id> DELETE - delete specific article
+
+/articles GET = 1000 articles
+
+//get 10 articles
+/articles?limit=10 GET = 10 articles
+
+//get articles from 11 to 20
+/articles?offset=10&limit=10 GET = 10 articles
+
+//pagination
+/articles?page=2&limit=10 GET = 10 articles (articles 11-20)
+/articles?page=2&perPage=10 GET = 10 articles (articles 11-20)
+
+//categorized article
+/articles/?category=food GET - get articles by category
+
+//never do this
+/articles/create POST - wrong
+/articles/update/<id> PUT - wrong
+/articles/delete/<id> DELETE - wrong
+
+Mock API
+Api First Design
+
+Api Versioning
+api/v1/articles/
+api/v2/articles/
+
+CORS
+Cross Origin Resource Sharing
