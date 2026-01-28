@@ -19,6 +19,7 @@ from django.urls import path, include
 from notes.views import index
 
 urlpatterns = [
+    path('newnotes/', include('newnotes.urls')),
     path('api/v1/notes/', include('notes.urls')),
     path('admin/', admin.site.urls),
     path('notes/',index,name="notes_homepage")
